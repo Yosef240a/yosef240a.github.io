@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>T.I.P.I. LTD. — Consulting Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --green-dark: #0f3d2e;
+            --green-main: #1f6b4a;
+            --green-light: #2f8f67;
+            --yellow: #f5d547;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Courier New", monospace;
+        }
+
+        body {
+            background-color: var(--green-main);
+            color: #e7f6ef;
+            background-image:
+                linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+                linear-gradient(-45deg, rgba(255,255,255,0.05) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, rgba(255,255,255,0.05) 75%),
+                linear-gradient(-45deg, transparent 75%, rgba(255,255,255,0.05) 75%);
+            background-size: 40px 40px;
+            background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1, h2, h3 {
+            color: var(--yellow);
+            margin-bottom: 20px;
+        }
+
+        p {
+            line-height: 1.7;
+            margin-bottom: 15px;
+            max-width: 900px;
+        }
+
+        /* HERO */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background-color: var(--green-dark);
+        }
+
+        .hero h1 {
+            font-size: 56px;
+        }
+
+        .hero p {
+            color: var(--yellow);
+            font-size: 18px;
+            max-width: 800px;
+        }
+
+        .btn {
+            margin-top: 30px;
+            display: inline-block;
+            background-color: var(--yellow);
+            color: var(--green-dark);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 2px solid var(--yellow);
+            width: fit-content;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--yellow);
+        }
+
+        /* GRID */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        /* CONTACT */
+        .contact {
+            height: 100vh;
+            background-color: var(--green-dark);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        form {
+            max-width: 500px;
+            margin-top: 30px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            background: transparent;
+            border: 2px solid var(--yellow);
+            color: var(--yellow);
+        }
+
+        input::placeholder, textarea::placeholder {
+            color: rgba(245, 213, 71, 0.7);
+        }
+
+        button {
+            background-color: var(--yellow);
+            color: var(--green-dark);
+            padding: 12px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #08251b;
+            padding: 30px 10%;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero">
+    <h1>T.I.P.I. LTD.</h1>
+    <p>
+        Independent consulting company focused on real estate strategy,
+        business operations structuring, and administrative support for
+        growing and relocating businesses. We work where structure,
+        clarity, and long-term value are required.
+    </p>
+    <a href="#contact" class="btn">Contacts</a>
+</section>
+
+<!-- 2. ABOUT -->
+<section>
+    <h2>Who We Are & How We Think</h2>
+    <p>
+        T.I.P.I. LTD. is a consulting firm built around practical decision-making,
+        not abstract theory. We support companies and private clients who need
+        clarity in real estate matters, internal business management, and daily
+        operational administration.
+    </p>
+    <p>
+        Our approach is analytical, detail-oriented, and grounded in real market
+        realities. We work closely with decision-makers to reduce uncertainty,
+        improve structure, and protect long-term interests.
+    </p>
+    <p>
+        The company operates internationally with a strong understanding of
+        regional regulations, property dynamics, and business administration
+        processes.
+    </p>
+</section>
+
+<!-- 3. SERVICES -->
+<section>
+    <h2>What We Actually Do</h2>
+    <div class="grid-3">
+        <div>
+            <h3>Real Estate Consulting</h3>
+            <p>
+                We advise on property acquisition, leasing strategy, and asset
+                evaluation for both corporate and private clients.
+            </p>
+            <p>
+                Our work includes risk assessment, location analysis, and
+                long-term value planning rather than short-term speculation.
+            </p>
+        </div>
+
+        <div>
+            <h3>Business Management Consulting</h3>
+            <p>
+                We help companies organize management processes, reporting
+                structures, and operational decision flows.
+            </p>
+            <p>
+                The focus is on efficiency, accountability, and sustainable
+                growth without unnecessary complexity.
+            </p>
+        </div>
+
+        <div>
+            <h3>Administrative & Support Services</h3>
+            <p>
+                We provide structured administrative support for businesses
+                that need reliable coordination and documentation control.
+            </p>
+            <p>
+                This includes internal procedures, external coordination, and
+                ongoing operational assistance.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 4. ADVANTAGES -->
+<section>
+    <h2>Why Clients Choose T.I.P.I.</h2>
+    <div class="grid-3">
+        <div>
+            <h3>Concrete Recommendations</h3>
+            <p>
+                We deliver clear conclusions and actionable steps, not generic
+                presentations or theoretical reports.
+            </p>
+        </div>
+        <div>
+            <h3>Structured Thinking</h3>
+            <p>
+                Every project is approached through systems, processes, and
+                long-term implications rather than isolated decisions.
+            </p>
+        </div>
+        <div>
+            <h3>Confidential & Independent</h3>
+            <p>
+                We operate independently from brokers and third parties,
+                protecting client interests and confidentiality.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section>
+    <h2>How We Work — Our Process</h2>
+    <div class="grid-3">
+        <div>
+            <h3>1. Analysis</h3>
+            <p>
+                We begin with a detailed review of the situation, objectives,
+                constraints, and available resources.
+            </p>
+        </div>
+        <div>
+            <h3>2. Structuring</h3>
+            <p>
+                We design practical solutions, decision frameworks, and
+                operational structures tailored to the client.
+            </p>
+        </div>
+        <div>
+            <h3>3. Support</h3>
+            <p>
+                We assist with implementation, coordination, and ongoing
+                adjustments where required.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- 6. CONTACT -->
+<section class="contact" id="contact">
+    <h2>Let’s Start a Conversation</h2>
+    <p>
+        If you are looking for a consulting partner who values clarity,
+        discretion, and structured thinking — we would be glad to hear from you.
+    </p>
+    <p>
+        Reach us by email or leave a message using the form below.
+    </p>
+
+    <p><strong>Email:</strong> contact@tipi.services</p>
+    <p><strong>Address:</strong> 3 Frisch Daniel, Tel Aviv-Jaffa, Central District, 6473104, Israel</p>
+
+    <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2025 T.I.P.I. LTD. All rights reserved.</p>
+    <p>Real Estate Consulting • Business Management Consulting • Administrative Support</p>
+</footer>
+
+</body>
+</html>
